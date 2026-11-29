@@ -2,12 +2,12 @@
   "benchmark_bookmaker": "pinnacle",
   "betting_certified": false,
   "consecutive_not_ready": 0,
-  "generated_at": "2026-11-28T21:43:53.859100+00:00",
+  "generated_at": "2026-11-29T21:45:37.707802+00:00",
   "latest_discovery_pinnacle_present": true,
   "latest_state": "PINNACLE_READY",
-  "latest_targeted_events": 9,
-  "latest_targeted_pinnacle_events": 5,
-  "observations": 63,
+  "latest_targeted_events": 14,
+  "latest_targeted_pinnacle_events": 10,
+  "observations": 64,
   "replacement_allowed": false,
   "schema": "pulsar-nba-market-availability-summary-v1"
 }

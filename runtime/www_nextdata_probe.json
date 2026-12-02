@@ -1,6 +1,6 @@
 {
   "schema": "pulsar-nba-nextdata-reference-probe-v1",
-  "checked_at": "2026-12-01T03:47:04.595874+00:00",
+  "checked_at": "2026-12-02T11:44:46.440710+00:00",
   "season": "2025-26",
   "role": "REFERENCE_ONLY",
   "predictive_evidence_eligible": false,
@@ -65,8 +65,8 @@
   "pages": {
     "teams_advanced": {
       "ok": true,
-      "next_data_sha256": "2701eaf9e1e973b3070aa698d5f1880b21d3e1ba1952613aa9482e5437ab4791",
-      "node_count": 3989,
+      "next_data_sha256": "ad7e1092f4d5f3fdda09e9d7538be1dffb958ecc1a01227052add632b702c05c",
+      "node_count": 4005,
       "max_depth": 11,
       "top_level_type": "dict",
       "top_level_keys": [
@@ -211,16 +211,16 @@
           "length": 16
         },
         {
+          "path": "props.pageProps.layout.header.links[4].children[2].children",
+          "length": 16
+        },
+        {
           "path": "props.pageProps.layout.subNav.links[1].children",
           "length": 16
         },
         {
-          "path": "props.pageProps.layout.header.links[4].children[2].children",
-          "length": 15
-        },
-        {
           "path": "props.pageProps.layout.subNav.links[2].children",
-          "length": 15
+          "length": 16
         },
         {
           "path": "props.pageProps.layout.header.links[13].children",
@@ -309,8 +309,8 @@
     },
     "teams_traditional": {
       "ok": true,
-      "next_data_sha256": "a47fc68fe5a3bb2311a950a4cfde419f4462eb3685667a1836ef086b37f8fc71",
-      "node_count": 3989,
+      "next_data_sha256": "a6369eadf2a99a86a88de67bfa65f067c271cf4754306591545ed1b2ce1b3eb8",
+      "node_count": 4005,
       "max_depth": 11,
       "top_level_type": "dict",
       "top_level_keys": [
@@ -455,16 +455,16 @@
           "length": 16
         },
         {
+          "path": "props.pageProps.layout.header.links[4].children[2].children",
+          "length": 16
+        },
+        {
           "path": "props.pageProps.layout.subNav.links[1].children",
           "length": 16
         },
         {
-          "path": "props.pageProps.layout.header.links[4].children[2].children",
-          "length": 15
-        },
-        {
           "path": "props.pageProps.layout.subNav.links[2].children",
-          "length": 15
+          "length": 16
         },
         {
           "path": "props.pageProps.layout.header.links[13].children",
@@ -553,8 +553,8 @@
     },
     "players_advanced": {
       "ok": true,
-      "next_data_sha256": "800cc84322ddf88f82799f6192366f91bcbfc9dbdae359af3f2f499500b50d3a",
-      "node_count": 4389,
+      "next_data_sha256": "49e70a4ad93d3e4ff7de130a976002a80ad8236c60c59a0f91dc390a67ad73ce",
+      "node_count": 4405,
       "max_depth": 11,
       "top_level_type": "dict",
       "top_level_keys": [
@@ -699,16 +699,16 @@
           "length": 16
         },
         {
+          "path": "props.pageProps.layout.header.links[4].children[2].children",
+          "length": 16
+        },
+        {
           "path": "props.pageProps.layout.subNav.links[1].children",
           "length": 16
         },
         {
-          "path": "props.pageProps.layout.header.links[4].children[2].children",
-          "length": 15
-        },
-        {
           "path": "props.pageProps.layout.subNav.links[2].children",
-          "length": 15
+          "length": 16
         },
         {
           "path": "props.pageProps.layout.header.links[13].children",
@@ -797,8 +797,8 @@
     },
     "players_traditional": {
       "ok": true,
-      "next_data_sha256": "6f19d939dcc56cc1aabb49c253fc1bbd75b8dcae10701a0e119b5246cd38f24d",
-      "node_count": 4389,
+      "next_data_sha256": "a8a162c9285395a5da84b370c150275d679a365e7401cc483d01a56afebee9a0",
+      "node_count": 4405,
       "max_depth": 11,
       "top_level_type": "dict",
       "top_level_keys": [
@@ -943,16 +943,16 @@
           "length": 16
         },
         {
+          "path": "props.pageProps.layout.header.links[4].children[2].children",
+          "length": 16
+        },
+        {
           "path": "props.pageProps.layout.subNav.links[1].children",
           "length": 16
         },
         {
-          "path": "props.pageProps.layout.header.links[4].children[2].children",
-          "length": 15
-        },
-        {
           "path": "props.pageProps.layout.subNav.links[2].children",
-          "length": 15
+          "length": 16
         },
         {
           "path": "props.pageProps.layout.header.links[13].children",

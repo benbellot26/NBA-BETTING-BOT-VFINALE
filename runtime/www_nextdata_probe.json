@@ -1,6 +1,6 @@
 {
   "schema": "pulsar-nba-nextdata-reference-probe-v1",
-  "checked_at": "2026-12-02T11:44:46.440710+00:00",
+  "checked_at": "2026-12-03T15:49:12.918676+00:00",
   "season": "2025-26",
   "role": "REFERENCE_ONLY",
   "predictive_evidence_eligible": false,
@@ -51,6 +51,7 @@
     "https://official.nba.com",
     "https://photostore.nba.com",
     "https://picks.nba.com/pickem",
+    "https://picks.nba.com/tournament-challenge",
     "https://pr.nba.com",
     "https://snapchat.com/add/nba",
     "https://sorare.com/nba",
@@ -59,14 +60,13 @@
     "https://store.nba.com",
     "https://store.nba.com/Nike/br-76+",
     "https://store.nba.com/custom-shop/c-2642",
-    "https://store.nba.com/footwear/d-1294282497+z-957317-2506523281",
-    "https://store.nba.com/hardwood-classics/c-48147129+z-9352503-894010671"
+    "https://store.nba.com/footwear/d-1294282497+z-957317-2506523281"
   ],
   "pages": {
     "teams_advanced": {
       "ok": true,
-      "next_data_sha256": "ad7e1092f4d5f3fdda09e9d7538be1dffb958ecc1a01227052add632b702c05c",
-      "node_count": 4005,
+      "next_data_sha256": "ec15e30fc4a96602a6818f3ae1f99a387fadd687c5bcc31af00743d4d649655d",
+      "node_count": 4030,
       "max_depth": 11,
       "top_level_type": "dict",
       "top_level_keys": [
@@ -294,6 +294,7 @@
         "https://official.nba.com",
         "https://photostore.nba.com",
         "https://picks.nba.com/pickem",
+        "https://picks.nba.com/tournament-challenge",
         "https://pr.nba.com",
         "https://snapchat.com/add/nba",
         "https://sorare.com/nba",
@@ -302,15 +303,14 @@
         "https://store.nba.com",
         "https://store.nba.com/Nike/br-76+",
         "https://store.nba.com/custom-shop/c-2642",
-        "https://store.nba.com/footwear/d-1294282497+z-957317-2506523281",
-        "https://store.nba.com/hardwood-classics/c-48147129+z-9352503-894010671"
+        "https://store.nba.com/footwear/d-1294282497+z-957317-2506523281"
       ],
       "reference_data_candidate": false
     },
     "teams_traditional": {
       "ok": true,
-      "next_data_sha256": "a6369eadf2a99a86a88de67bfa65f067c271cf4754306591545ed1b2ce1b3eb8",
-      "node_count": 4005,
+      "next_data_sha256": "9f993ed593b690938f84a164f174fb6efd13536c17eceeeb051d3e3857504529",
+      "node_count": 4030,
       "max_depth": 11,
       "top_level_type": "dict",
       "top_level_keys": [
@@ -538,6 +538,7 @@
         "https://official.nba.com",
         "https://photostore.nba.com",
         "https://picks.nba.com/pickem",
+        "https://picks.nba.com/tournament-challenge",
         "https://pr.nba.com",
         "https://snapchat.com/add/nba",
         "https://sorare.com/nba",
@@ -546,15 +547,14 @@
         "https://store.nba.com",
         "https://store.nba.com/Nike/br-76+",
         "https://store.nba.com/custom-shop/c-2642",
-        "https://store.nba.com/footwear/d-1294282497+z-957317-2506523281",
-        "https://store.nba.com/hardwood-classics/c-48147129+z-9352503-894010671"
+        "https://store.nba.com/footwear/d-1294282497+z-957317-2506523281"
       ],
       "reference_data_candidate": false
     },
     "players_advanced": {
       "ok": true,
-      "next_data_sha256": "49e70a4ad93d3e4ff7de130a976002a80ad8236c60c59a0f91dc390a67ad73ce",
-      "node_count": 4405,
+      "next_data_sha256": "3478a72638788eb7fcf5c39f07bc1da7fa900b694c3848e23fd88c84f1b5252b",
+      "node_count": 4430,
       "max_depth": 11,
       "top_level_type": "dict",
       "top_level_keys": [
@@ -782,6 +782,7 @@
         "https://official.nba.com",
         "https://photostore.nba.com",
         "https://picks.nba.com/pickem",
+        "https://picks.nba.com/tournament-challenge",
         "https://pr.nba.com",
         "https://snapchat.com/add/nba",
         "https://sorare.com/nba",
@@ -790,15 +791,14 @@
         "https://store.nba.com",
         "https://store.nba.com/Nike/br-76+",
         "https://store.nba.com/custom-shop/c-2642",
-        "https://store.nba.com/footwear/d-1294282497+z-957317-2506523281",
-        "https://store.nba.com/hardwood-classics/c-48147129+z-9352503-894010671"
+        "https://store.nba.com/footwear/d-1294282497+z-957317-2506523281"
       ],
       "reference_data_candidate": false
     },
     "players_traditional": {
       "ok": true,
-      "next_data_sha256": "a8a162c9285395a5da84b370c150275d679a365e7401cc483d01a56afebee9a0",
-      "node_count": 4405,
+      "next_data_sha256": "73f5f0e50846d3ce58943b509ddd25879e9cec43fa07f0bef4b4c61b27186819",
+      "node_count": 4430,
       "max_depth": 11,
       "top_level_type": "dict",
       "top_level_keys": [
@@ -1026,6 +1026,7 @@
         "https://official.nba.com",
         "https://photostore.nba.com",
         "https://picks.nba.com/pickem",
+        "https://picks.nba.com/tournament-challenge",
         "https://pr.nba.com",
         "https://snapchat.com/add/nba",
         "https://sorare.com/nba",
@@ -1034,8 +1035,7 @@
         "https://store.nba.com",
         "https://store.nba.com/Nike/br-76+",
         "https://store.nba.com/custom-shop/c-2642",
-        "https://store.nba.com/footwear/d-1294282497+z-957317-2506523281",
-        "https://store.nba.com/hardwood-classics/c-48147129+z-9352503-894010671"
+        "https://store.nba.com/footwear/d-1294282497+z-957317-2506523281"
       ],
       "reference_data_candidate": false
     }

@@ -2910,7 +2910,7 @@
       "reference_id": "espn-401914130"
     }
   ],
-  "observed_at": "2026-12-08T00:46:49.300589+00:00",
+  "observed_at": "2026-12-08T00:47:21.993085+00:00",
   "player_advanced": [
     {
       "DEF_RATING": 111.60602484194196,
@@ -19421,7 +19421,7 @@
   "schema": "pulsar-nba-gamebook-stat-pack-v1",
   "season": "2026-27",
   "source": "NBA_OFFICIAL_SCORERS_REPORT",
-  "stat_pack_sha256": "147c0740b7058cc12e798f0cd1fd13d7f141cb9aaededdfce35492ab0657d180",
+  "stat_pack_sha256": "ec7670e5ffab6b9073d9f32702c5984893e295fb9db42b55748a45441b15ed2b",
   "teams_with_games": 30,
   "usage_scale": "fraction_0_to_1"
 }

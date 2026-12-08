@@ -1,12 +1,12 @@
 {
   "schema": "pulsar-nba-health-v1",
-  "generated_at": "2026-12-07T18:50:55.335862+00:00",
+  "generated_at": "2026-12-08T00:46:49.406047+00:00",
   "state": "PROVIDER_DEGRADED",
   "live_operational": false,
   "real_betting_authorized": false,
   "research_readiness": {
     "schema": "pulsar-nba-research-readiness-v1",
-    "generated_at": "2026-12-07T18:50:55.347102+00:00",
+    "generated_at": "2026-12-08T00:46:49.420033+00:00",
     "role": "RESEARCH_STATUS_ONLY",
     "live_betting_authorized": false,
     "betting_certified": false,
@@ -46,7 +46,7 @@
         "ready": false,
         "blocker": "prospective_provider_shadow_evidence_incomplete",
         "next_action": "continue prospective gamebook-provider shadow collection",
-        "gamebooks": 395,
+        "gamebooks": 402,
         "teams_with_games": 30,
         "review_failures": [
           "resolved_n<250",
@@ -81,9 +81,9 @@
   "provider_ok": false,
   "provider_state": "BLOCKED",
   "diagnostics": {
-    "provider_age_hours": 21.597940788055553,
+    "provider_age_hours": 27.529626950555556,
     "provider_fresh": true,
-    "market_age_hours": 20.975698930833335,
+    "market_age_hours": 26.907385093333332,
     "market_fresh": true
   },
   "provider_details": {
@@ -554,11 +554,11 @@
   "gamebook_reference": {
     "role": "ALTERNATE_REFERENCE_ONLY",
     "season": "2026-27",
-    "date_to": "12/05/2026",
-    "gamebooks": 395,
-    "expected_gamebooks": 396,
+    "date_to": "12/06/2026",
+    "gamebooks": 402,
+    "expected_gamebooks": 403,
     "missing_gamebooks": 1,
-    "gamebook_completeness": 0.9974747474747475,
+    "gamebook_completeness": 0.9975186104218362,
     "collection_complete": false,
     "teams_with_games": 30,
     "production_provider_authorized": false

@@ -1,38 +1,38 @@
 {
   "schema": "pulsar-nba-market-smoke-v2",
-  "checked_at": "2026-12-09T00:41:47.169696+00:00",
+  "checked_at": "2026-12-10T05:02:11.113532+00:00",
   "request_count": 1,
-  "events": 2,
-  "pinnacle_events": 1,
+  "events": 14,
+  "pinnacle_events": 13,
   "query_mode": "TARGETED_BOOKMAKER",
   "requested_bookmakers": [
     "pinnacle"
   ],
-  "raw_events_with_any_bookmaker": 1,
-  "raw_events_with_pinnacle": 1,
+  "raw_events_with_any_bookmaker": 13,
+  "raw_events_with_pinnacle": 13,
   "raw_empty_bookmaker_events": 1,
   "market_book_counts": {
-    "ML": 1,
-    "SPREAD": 1,
-    "TOTAL": 1
+    "ML": 13,
+    "SPREAD": 13,
+    "TOTAL": 13
   },
   "paired_pinnacle_market_events": {
-    "ML": 1,
-    "SPREAD": 1,
-    "TOTAL": 1
+    "ML": 13,
+    "SPREAD": 13,
+    "TOTAL": 13
   },
   "fresh_pinnacle_market_events": {
-    "ML": 1,
-    "SPREAD": 1,
-    "TOTAL": 1
+    "ML": 13,
+    "SPREAD": 13,
+    "TOTAL": 13
   },
-  "complete_pinnacle_events": 1,
+  "complete_pinnacle_events": 13,
   "availability_state": "PINNACLE_READY",
   "benchmark_bookmaker": "pinnacle",
   "pinnacle_replacement_allowed": false,
   "quota": {
-    "remaining": 464,
-    "used": 36,
+    "remaining": 461,
+    "used": 39,
     "last_cost": 3
   },
   "coverage_ready": true,

@@ -1,6 +1,6 @@
 {
   "schema": "pulsar-nba-nextdata-reference-probe-v1",
-  "checked_at": "2026-12-10T04:04:08.445816+00:00",
+  "checked_at": "2026-12-11T06:32:56.082223+00:00",
   "season": "2025-26",
   "role": "REFERENCE_ONLY",
   "predictive_evidence_eligible": false,
@@ -65,7 +65,7 @@
   "pages": {
     "teams_advanced": {
       "ok": true,
-      "next_data_sha256": "061a037a90a6c70b70882269e1ae241b225b8312ae15703865e93c2bda5e7b42",
+      "next_data_sha256": "9b5c951f65a48e4b53e06b074d4ba59f24543c7574f3764ba0682048b14ab4eb",
       "node_count": 4030,
       "max_depth": 11,
       "top_level_type": "dict",
@@ -236,6 +236,10 @@
         },
         {
           "path": "props.clientConfigSettings.validRedirectUrls",
+          "length": 11
+        },
+        {
+          "path": "props.pageProps.layout.header.links[3].children",
           "length": 11
         },
         {
@@ -309,7 +313,7 @@
     },
     "teams_traditional": {
       "ok": true,
-      "next_data_sha256": "b7ec4f81e770b513287efeb501bcbbdaa2df33e843c0b0df4810944346c000a1",
+      "next_data_sha256": "97985acde0cebd5e39e6835ce40888a02a07759726d8a4d9e795b8dd6603c4bf",
       "node_count": 4030,
       "max_depth": 11,
       "top_level_type": "dict",
@@ -483,6 +487,10 @@
           "length": 11
         },
         {
+          "path": "props.pageProps.layout.header.links[3].children",
+          "length": 11
+        },
+        {
           "path": "props.pageProps.layout.header.links[4].children[4].children",
           "length": 11
         },
@@ -553,7 +561,7 @@
     },
     "players_advanced": {
       "ok": true,
-      "next_data_sha256": "216d3968291975e86c28825fa2445bd9027f608c6a9af72f3250f930493cbe72",
+      "next_data_sha256": "033f2a8a0b5cae9ec05c87d25066b8bf80f026cfb5fee5f4e420ac142ff04cb3",
       "node_count": 4430,
       "max_depth": 11,
       "top_level_type": "dict",
@@ -724,6 +732,10 @@
         },
         {
           "path": "props.clientConfigSettings.validRedirectUrls",
+          "length": 11
+        },
+        {
+          "path": "props.pageProps.layout.header.links[3].children",
           "length": 11
         },
         {
@@ -797,7 +809,7 @@
     },
     "players_traditional": {
       "ok": true,
-      "next_data_sha256": "7f9111ca34906ca8fd6b8528351d0e31c5ab8ac722de095af562c1fee570dfb4",
+      "next_data_sha256": "3aaacaa78212cc21111615ce55f71a08ac4c14ada765ee5b0d3a07365758195c",
       "node_count": 4430,
       "max_depth": 11,
       "top_level_type": "dict",
@@ -968,6 +980,10 @@
         },
         {
           "path": "props.clientConfigSettings.validRedirectUrls",
+          "length": 11
+        },
+        {
+          "path": "props.pageProps.layout.header.links[3].children",
           "length": 11
         },
         {

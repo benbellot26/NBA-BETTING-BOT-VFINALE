@@ -1,12 +1,12 @@
 {
   "schema": "pulsar-nba-health-v1",
-  "generated_at": "2026-12-12T04:30:28.954552+00:00",
+  "generated_at": "2026-12-12T06:30:33.565479+00:00",
   "state": "PROVIDER_DEGRADED",
   "live_operational": false,
   "real_betting_authorized": false,
   "research_readiness": {
     "schema": "pulsar-nba-research-readiness-v1",
-    "generated_at": "2026-12-12T04:30:28.968394+00:00",
+    "generated_at": "2026-12-12T06:30:33.576245+00:00",
     "role": "RESEARCH_STATUS_ONLY",
     "live_betting_authorized": false,
     "betting_certified": false,
@@ -81,9 +81,9 @@
   "provider_ok": false,
   "provider_state": "BLOCKED",
   "diagnostics": {
-    "provider_age_hours": 21.957051579999998,
+    "provider_age_hours": 0.005292686666666667,
     "provider_fresh": true,
-    "market_age_hours": 21.38312578,
+    "market_age_hours": 23.38440659305556,
     "market_fresh": true
   },
   "provider_details": {
@@ -120,7 +120,7 @@
     "provider_not_operational:BLOCKED"
   ],
   "runner_probe": {
-    "checked_at": "2026-12-11T06:32:39.675658+00:00",
+    "checked_at": "2026-12-12T06:29:52.544814+00:00",
     "reachable_routes": [
       "espn_reference_schedule",
       "nba_pr_schedule_release",
@@ -142,84 +142,84 @@
         "name": "cdn_schedule_json",
         "ok": false,
         "state": "ACCESS_BLOCKED",
-        "elapsed_ms": 94.3,
+        "elapsed_ms": 73.6,
         "error": "GET https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json failed: HTTP 403"
       },
       "cdn_schedule_json_legacy": {
         "name": "cdn_schedule_json_legacy",
         "ok": false,
         "state": "ACCESS_BLOCKED",
-        "elapsed_ms": 35.6,
+        "elapsed_ms": 40.0,
         "error": "GET https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_1.json failed: HTTP 403"
       },
       "data_nba_mobile_schedule": {
         "name": "data_nba_mobile_schedule",
         "ok": false,
         "state": "ACCESS_BLOCKED",
-        "elapsed_ms": 246.9,
+        "elapsed_ms": 273.6,
         "error": "GET https://data.nba.com/data/10s/v2015/json/mobile_teams/nba/2026/league/00_full_schedule.json failed: HTTP 403"
       },
       "espn_reference_schedule": {
         "name": "espn_reference_schedule",
         "ok": true,
         "state": "REACHABLE",
-        "elapsed_ms": 347.6,
+        "elapsed_ms": 169.2,
         "size": 3
       },
       "api_hub_schedule_page": {
         "name": "api_hub_schedule_page",
         "ok": false,
         "state": "UNAVAILABLE",
-        "elapsed_ms": 136.6,
+        "elapsed_ms": 340.7,
         "error": "GET https://api-hub.nba.com/schedule failed: HTTP 461"
       },
       "nba_pr_schedule_release": {
         "name": "nba_pr_schedule_release",
         "ok": true,
         "state": "REACHABLE",
-        "elapsed_ms": 410.3,
-        "size": 46324
+        "elapsed_ms": 366.9,
+        "size": 46318
       },
       "nba_pr_schedule_pdf": {
         "name": "nba_pr_schedule_pdf",
         "ok": true,
         "state": "REACHABLE",
-        "elapsed_ms": 1567.9,
+        "elapsed_ms": 1288.0,
         "size": 1200
       },
       "www_nba_stats_page": {
         "name": "www_nba_stats_page",
         "ok": true,
         "state": "REACHABLE",
-        "elapsed_ms": 518.4,
-        "size": 297608
+        "elapsed_ms": 241.1,
+        "size": 297505
       },
       "official_injury_page": {
         "name": "official_injury_page",
         "ok": true,
         "state": "REACHABLE",
-        "elapsed_ms": 223.7,
-        "size": 206784
+        "elapsed_ms": 314.5,
+        "size": 206286
       },
       "historical_injury_page": {
         "name": "historical_injury_page",
         "ok": true,
         "state": "REACHABLE",
-        "elapsed_ms": 522.8,
-        "size": 206784
+        "elapsed_ms": 215.7,
+        "size": 206286
       },
       "known_official_injury_pdf": {
         "name": "known_official_injury_pdf",
         "ok": true,
         "state": "REACHABLE",
-        "elapsed_ms": 171.0,
+        "elapsed_ms": 324.8,
         "size": 87753
       },
       "historical_stats_api": {
         "name": "historical_stats_api",
         "ok": false,
         "state": "TIMEOUT",
-        "elapsed_ms": 10112.6,
+        "elapsed_ms": 10067.6,
         "error": "GET https://stats.nba.com/stats/leaguedashteamstats failed: TimeoutError"
       }
     }
@@ -260,15 +260,15 @@
     "consensus_replaces_pinnacle": false
   },
   "www_stats_probe": {
-    "checked_at": "2026-12-11T06:32:54.167004+00:00",
+    "checked_at": "2026-12-12T06:30:06.367504+00:00",
     "season": "2025-26",
     "all_pages_reachable": true,
     "structured_candidate_for_reference_parser": true,
     "pages": {
       "teams_advanced": {
         "ok": true,
-        "bytes": 297794,
-        "sha256": "d52dc6ff280a10f24c502c22cdc810991fcfe6d3e6c8399903271fba1a362aa5",
+        "bytes": 297706,
+        "sha256": "a473ab2ba0ead0483d946930b478378efaa46f111b737f818023bd60486eb066",
         "marker_counts": {
           "OFF_RATING": 0,
           "DEF_RATING": 0,
@@ -298,8 +298,8 @@
       },
       "teams_traditional": {
         "ok": true,
-        "bytes": 297824,
-        "sha256": "d19f4a89bfbe5159cbf7260baf5fb639aa7c6798fdd4f5402e5844d627c85380",
+        "bytes": 297736,
+        "sha256": "886af6c2fb10d5480184f486b2c7586de636bfd6eb1c14c9f010235b4b88f7f8",
         "marker_counts": {
           "OFF_RATING": 0,
           "DEF_RATING": 0,
@@ -329,8 +329,8 @@
       },
       "players_advanced": {
         "ok": true,
-        "bytes": 375419,
-        "sha256": "e1ca1cdd8d70f4c363ce433399894380f7b7b87924c8f56e947c0406b4dfed85",
+        "bytes": 375331,
+        "sha256": "54b2baab52d0dc1770daade02442a458ae29818b30f059beedf73245821b43aa",
         "marker_counts": {
           "OFF_RATING": 0,
           "DEF_RATING": 0,
@@ -360,8 +360,8 @@
       },
       "players_traditional": {
         "ok": true,
-        "bytes": 375449,
-        "sha256": "483a0b9f40ecf2028ccd8c2814593a4f8d0c5ee85f78db29cc496a7ecdcd6c82",
+        "bytes": 375361,
+        "sha256": "d29dd03c30d6d7dca9ed2a3749db989801f1642289ab17f3ee5a51ef48898206",
         "marker_counts": {
           "OFF_RATING": 0,
           "DEF_RATING": 0,
@@ -594,7 +594,7 @@
     "betting_certified": false
   },
   "official_report_probe": {
-    "checked_at": "2026-12-11T06:32:57.718108+00:00",
+    "checked_at": "2026-12-12T06:30:09.203345+00:00",
     "official_gamebook_candidate": true,
     "media_central_reachable": true,
     "production_provider_authorized": false,
@@ -673,8 +673,8 @@
     },
     "media_central": {
       "ok": true,
-      "bytes": 244611,
-      "sha256": "30c3067ef6392dbd5eca8579fbc71d472926ac701ab137fd4c054bd851999c76",
+      "bytes": 244523,
+      "sha256": "73b1f5d933b6028a88d74c33652a226a5cefceae65639f17944930df649b068c",
       "term_hits": {
         "Latest Boxscore Lines": false,
         "Game-by-Game": false,

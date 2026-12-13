@@ -1,6 +1,6 @@
 {
   "schema": "pulsar-nba-www-stats-structure-probe-v1",
-  "checked_at": "2026-12-12T06:30:06.367504+00:00",
+  "checked_at": "2026-12-13T05:10:46.328419+00:00",
   "season": "2025-26",
   "role": "NETWORK_DIAGNOSTIC_ONLY",
   "predictive_evidence_eligible": false,
@@ -11,8 +11,8 @@
   "pages": {
     "teams_advanced": {
       "ok": true,
-      "bytes": 297706,
-      "sha256": "a473ab2ba0ead0483d946930b478378efaa46f111b737f818023bd60486eb066",
+      "bytes": 297701,
+      "sha256": "c6608cd4913285b77c1dbf9295909da101088f3b6fc84d432055006085e9dd4b",
       "marker_counts": {
         "OFF_RATING": 0,
         "DEF_RATING": 0,
@@ -42,8 +42,8 @@
     },
     "teams_traditional": {
       "ok": true,
-      "bytes": 297736,
-      "sha256": "886af6c2fb10d5480184f486b2c7586de636bfd6eb1c14c9f010235b4b88f7f8",
+      "bytes": 297731,
+      "sha256": "5e897fcfcd3fce84f0df8ea0061c5673bb27d8ca7a693d96fb6a3991d82b2c2b",
       "marker_counts": {
         "OFF_RATING": 0,
         "DEF_RATING": 0,
@@ -73,8 +73,8 @@
     },
     "players_advanced": {
       "ok": true,
-      "bytes": 375331,
-      "sha256": "54b2baab52d0dc1770daade02442a458ae29818b30f059beedf73245821b43aa",
+      "bytes": 375326,
+      "sha256": "ecc97c302064ffd800e8a86bbcd49133ba5f6a8b7a1b7e160e723849a362b56f",
       "marker_counts": {
         "OFF_RATING": 0,
         "DEF_RATING": 0,
@@ -104,8 +104,8 @@
     },
     "players_traditional": {
       "ok": true,
-      "bytes": 375361,
-      "sha256": "d29dd03c30d6d7dca9ed2a3749db989801f1642289ab17f3ee5a51ef48898206",
+      "bytes": 375356,
+      "sha256": "0277f813945bcc26c993ef3160b690257dd39ee88d871cebd2febc07c92a3010",
       "marker_counts": {
         "OFF_RATING": 0,
         "DEF_RATING": 0,

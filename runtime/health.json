@@ -1,12 +1,12 @@
 {
   "schema": "pulsar-nba-health-v1",
-  "generated_at": "2026-12-13T06:14:37.974968+00:00",
+  "generated_at": "2026-12-13T11:28:50.405812+00:00",
   "state": "PROVIDER_DEGRADED",
   "live_operational": false,
   "real_betting_authorized": false,
   "research_readiness": {
     "schema": "pulsar-nba-research-readiness-v1",
-    "generated_at": "2026-12-13T06:14:37.988870+00:00",
+    "generated_at": "2026-12-13T11:28:50.419747+00:00",
     "role": "RESEARCH_STATUS_ONLY",
     "live_betting_authorized": false,
     "betting_certified": false,
@@ -81,9 +81,9 @@
   "provider_ok": false,
   "provider_state": "BLOCKED",
   "diagnostics": {
-    "provider_age_hours": 1.0602903825,
+    "provider_age_hours": 6.297076728055556,
     "provider_fresh": true,
-    "market_age_hours": 0.6261951308333333,
+    "market_age_hours": 5.86298147638889,
     "market_fresh": true
   },
   "provider_details": {
@@ -568,7 +568,7 @@
     "generation": "pulsar-nba-gamebook-provider-shadow-v1",
     "status": "NO_ELIGIBLE_FINAL_WINDOW",
     "target_date": "2026-12-13",
-    "checked_at": "2026-12-13T06:14:31.316420+00:00",
+    "checked_at": "2026-12-13T11:28:50.115299+00:00",
     "forecasts": 0,
     "last_added": 0,
     "gamebook_completeness": null,

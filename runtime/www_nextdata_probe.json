@@ -1,6 +1,6 @@
 {
   "schema": "pulsar-nba-nextdata-reference-probe-v1",
-  "checked_at": "2026-12-14T04:21:05.474883+00:00",
+  "checked_at": "2026-12-15T10:46:07.339998+00:00",
   "season": "2025-26",
   "role": "REFERENCE_ONLY",
   "predictive_evidence_eligible": false,
@@ -65,7 +65,7 @@
   "pages": {
     "teams_advanced": {
       "ok": true,
-      "next_data_sha256": "96ab6a9114deab06e4e7d41cbf798edb4af92a8c658635041bc773074773bd58",
+      "next_data_sha256": "778f25d07dfff39fc3daa47d28ea370d72a6d4e63750f03dd99598f44b018dc4",
       "node_count": 4030,
       "max_depth": 11,
       "top_level_type": "dict",
@@ -204,7 +204,7 @@
         },
         {
           "path": "props.pageProps.layout.header.links",
-          "length": 16
+          "length": 17
         },
         {
           "path": "props.pageProps.layout.header.links[4].children[1].children",
@@ -223,7 +223,7 @@
           "length": 16
         },
         {
-          "path": "props.pageProps.layout.header.links[13].children",
+          "path": "props.pageProps.layout.header.links[14].children",
           "length": 14
         },
         {
@@ -239,10 +239,6 @@
           "length": 11
         },
         {
-          "path": "props.pageProps.layout.header.links[3].children",
-          "length": 11
-        },
-        {
           "path": "props.pageProps.layout.header.links[4].children[4].children",
           "length": 11
         },
@@ -252,6 +248,10 @@
         },
         {
           "path": "props.pageProps.layout.footer.legal",
+          "length": 10
+        },
+        {
+          "path": "props.pageProps.layout.header.links[3].children",
           "length": 10
         }
       ],
@@ -313,7 +313,7 @@
     },
     "teams_traditional": {
       "ok": true,
-      "next_data_sha256": "2e41dbae8c896f3635d8501f337a84e48ce87324b8db8190218b01d44b652bb4",
+      "next_data_sha256": "df8c797624fb50b03cbb71a2c196cb18299af0aba704942cd179dbc99f0a3fbc",
       "node_count": 4030,
       "max_depth": 11,
       "top_level_type": "dict",
@@ -452,7 +452,7 @@
         },
         {
           "path": "props.pageProps.layout.header.links",
-          "length": 16
+          "length": 17
         },
         {
           "path": "props.pageProps.layout.header.links[4].children[1].children",
@@ -471,7 +471,7 @@
           "length": 16
         },
         {
-          "path": "props.pageProps.layout.header.links[13].children",
+          "path": "props.pageProps.layout.header.links[14].children",
           "length": 14
         },
         {
@@ -487,10 +487,6 @@
           "length": 11
         },
         {
-          "path": "props.pageProps.layout.header.links[3].children",
-          "length": 11
-        },
-        {
           "path": "props.pageProps.layout.header.links[4].children[4].children",
           "length": 11
         },
@@ -500,6 +496,10 @@
         },
         {
           "path": "props.pageProps.layout.footer.legal",
+          "length": 10
+        },
+        {
+          "path": "props.pageProps.layout.header.links[3].children",
           "length": 10
         }
       ],
@@ -561,7 +561,7 @@
     },
     "players_advanced": {
       "ok": true,
-      "next_data_sha256": "e870d269976c6cd63e9151c9079f6d052f78b68c70a4e25a95a8491a58de236c",
+      "next_data_sha256": "4127a9d576328227aae597e5ad6b0ca17986d2eac6030b61f19823c832058870",
       "node_count": 4430,
       "max_depth": 11,
       "top_level_type": "dict",
@@ -700,7 +700,7 @@
         },
         {
           "path": "props.pageProps.layout.header.links",
-          "length": 16
+          "length": 17
         },
         {
           "path": "props.pageProps.layout.header.links[4].children[1].children",
@@ -719,7 +719,7 @@
           "length": 16
         },
         {
-          "path": "props.pageProps.layout.header.links[13].children",
+          "path": "props.pageProps.layout.header.links[14].children",
           "length": 14
         },
         {
@@ -735,10 +735,6 @@
           "length": 11
         },
         {
-          "path": "props.pageProps.layout.header.links[3].children",
-          "length": 11
-        },
-        {
           "path": "props.pageProps.layout.header.links[4].children[4].children",
           "length": 11
         },
@@ -748,6 +744,10 @@
         },
         {
           "path": "props.pageProps.layout.footer.legal",
+          "length": 10
+        },
+        {
+          "path": "props.pageProps.layout.header.links[3].children",
           "length": 10
         }
       ],
@@ -809,7 +809,7 @@
     },
     "players_traditional": {
       "ok": true,
-      "next_data_sha256": "b71a0ae89fb9baac03d9ededa151eff3bef34fd7967f0daf3b93fcaa02ab5a1d",
+      "next_data_sha256": "155c8e13f153f7cf9a2e53d9ae6ac87a7414bce7e8b825ee730334dde2d76b0e",
       "node_count": 4430,
       "max_depth": 11,
       "top_level_type": "dict",
@@ -948,7 +948,7 @@
         },
         {
           "path": "props.pageProps.layout.header.links",
-          "length": 16
+          "length": 17
         },
         {
           "path": "props.pageProps.layout.header.links[4].children[1].children",
@@ -967,7 +967,7 @@
           "length": 16
         },
         {
-          "path": "props.pageProps.layout.header.links[13].children",
+          "path": "props.pageProps.layout.header.links[14].children",
           "length": 14
         },
         {
@@ -983,10 +983,6 @@
           "length": 11
         },
         {
-          "path": "props.pageProps.layout.header.links[3].children",
-          "length": 11
-        },
-        {
           "path": "props.pageProps.layout.header.links[4].children[4].children",
           "length": 11
         },
@@ -996,6 +992,10 @@
         },
         {
           "path": "props.pageProps.layout.footer.legal",
+          "length": 10
+        },
+        {
+          "path": "props.pageProps.layout.header.links[3].children",
           "length": 10
         }
       ],

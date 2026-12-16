@@ -1,6 +1,6 @@
 {
   "schema": "pulsar-nba-runner-network-probe-v1",
-  "checked_at": "2026-12-16T06:29:14.221287+00:00",
+  "checked_at": "2026-12-16T21:40:27.222114+00:00",
   "season": "2026-27",
   "probe_season": "2025-26",
   "role": "NETWORK_DIAGNOSTIC_ONLY",
@@ -9,7 +9,6 @@
   "reachable_routes": [
     "espn_reference_schedule",
     "nba_pr_schedule_release",
-    "nba_pr_schedule_pdf",
     "www_nba_stats_page",
     "official_injury_page",
     "historical_injury_page",
@@ -27,84 +26,84 @@
       "name": "cdn_schedule_json",
       "ok": false,
       "state": "ACCESS_BLOCKED",
-      "elapsed_ms": 151.5,
+      "elapsed_ms": 133.9,
       "error": "GET https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json failed: HTTP 403"
     },
     "cdn_schedule_json_legacy": {
       "name": "cdn_schedule_json_legacy",
       "ok": false,
       "state": "ACCESS_BLOCKED",
-      "elapsed_ms": 46.6,
+      "elapsed_ms": 58.4,
       "error": "GET https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_1.json failed: HTTP 403"
     },
     "data_nba_mobile_schedule": {
       "name": "data_nba_mobile_schedule",
       "ok": false,
       "state": "ACCESS_BLOCKED",
-      "elapsed_ms": 194.8,
+      "elapsed_ms": 282.4,
       "error": "GET https://data.nba.com/data/10s/v2015/json/mobile_teams/nba/2026/league/00_full_schedule.json failed: HTTP 403"
     },
     "espn_reference_schedule": {
       "name": "espn_reference_schedule",
       "ok": true,
       "state": "REACHABLE",
-      "elapsed_ms": 487.7,
+      "elapsed_ms": 363.3,
       "size": 3
     },
     "api_hub_schedule_page": {
       "name": "api_hub_schedule_page",
       "ok": false,
       "state": "UNAVAILABLE",
-      "elapsed_ms": 318.9,
+      "elapsed_ms": 264.1,
       "error": "GET https://api-hub.nba.com/schedule failed: HTTP 461"
     },
     "nba_pr_schedule_release": {
       "name": "nba_pr_schedule_release",
       "ok": true,
       "state": "REACHABLE",
-      "elapsed_ms": 586.9,
-      "size": 46317
+      "elapsed_ms": 709.3,
+      "size": 373737
     },
     "nba_pr_schedule_pdf": {
       "name": "nba_pr_schedule_pdf",
-      "ok": true,
-      "state": "REACHABLE",
-      "elapsed_ms": 1450.0,
-      "size": 1200
+      "ok": false,
+      "state": "UNAVAILABLE",
+      "elapsed_ms": 295.7,
+      "error": "NBA Communications release exposed no schedule-by-date PDF"
     },
     "www_nba_stats_page": {
       "name": "www_nba_stats_page",
       "ok": true,
       "state": "REACHABLE",
-      "elapsed_ms": 403.9,
-      "size": 298365
+      "elapsed_ms": 738.3,
+      "size": 298794
     },
     "official_injury_page": {
       "name": "official_injury_page",
       "ok": true,
       "state": "REACHABLE",
-      "elapsed_ms": 177.4,
-      "size": 207046
+      "elapsed_ms": 332.7,
+      "size": 237387
     },
     "historical_injury_page": {
       "name": "historical_injury_page",
       "ok": true,
       "state": "REACHABLE",
-      "elapsed_ms": 328.2,
-      "size": 207046
+      "elapsed_ms": 767.9,
+      "size": 237387
     },
     "known_official_injury_pdf": {
       "name": "known_official_injury_pdf",
       "ok": true,
       "state": "REACHABLE",
-      "elapsed_ms": 133.6,
+      "elapsed_ms": 271.4,
       "size": 87753
     },
     "historical_stats_api": {
       "name": "historical_stats_api",
       "ok": false,
       "state": "TIMEOUT",
-      "elapsed_ms": 10128.4,
+      "elapsed_ms": 10121.9,
       "error": "GET https://stats.nba.com/stats/leaguedashteamstats failed: TimeoutError"
     }
   }

@@ -1,11 +1,11 @@
 {
   "limit": 48,
   "purposes": {
-    "market_smoke": 1
+    "market_smoke": 2
   },
-  "remaining": 47,
+  "remaining": 46,
   "schema": "pulsar-nba-odds-budget-v1",
-  "updated_at": "2026-12-16T06:58:23.707910+00:00",
-  "used": 1,
+  "updated_at": "2026-12-16T22:12:06.601126+00:00",
+  "used": 2,
   "utc_date": "2026-12-16"
 }

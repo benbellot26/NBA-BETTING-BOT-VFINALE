@@ -1,12 +1,12 @@
 {
   "schema": "pulsar-nba-health-v1",
-  "generated_at": "2026-12-16T06:48:16.820794+00:00",
+  "generated_at": "2026-12-16T06:58:23.988318+00:00",
   "state": "PROVIDER_DEGRADED",
   "live_operational": false,
   "real_betting_authorized": false,
   "research_readiness": {
     "schema": "pulsar-nba-research-readiness-v1",
-    "generated_at": "2026-12-16T06:48:16.833476+00:00",
+    "generated_at": "2026-12-16T06:58:24.002361+00:00",
     "role": "RESEARCH_STATUS_ONLY",
     "live_betting_authorized": false,
     "betting_certified": false,
@@ -28,8 +28,8 @@
         "state": "PINNACLE_READY",
         "ready": true,
         "next_action": "capture prospective Pinnacle entry/close evidence",
-        "targeted_events": 2,
-        "pinnacle_events": 2,
+        "targeted_events": 14,
+        "pinnacle_events": 14,
         "regional_pinnacle_present": true,
         "complete_consensus_events": 1,
         "replacement_allowed": false
@@ -81,9 +81,9 @@
   "provider_ok": false,
   "provider_state": "BLOCKED",
   "diagnostics": {
-    "provider_age_hours": 0.3107709983333333,
+    "provider_age_hours": 0.47942864388888884,
     "provider_fresh": true,
-    "market_age_hours": 19.36930313027778,
+    "market_age_hours": 4.992666666666667e-05,
     "market_fresh": true
   },
   "provider_details": {
@@ -745,11 +745,10 @@
     }
   },
   "odds_budget": {
-    "used": 2,
+    "used": 1,
     "limit": 48,
-    "remaining": 46,
+    "remaining": 47,
     "purposes": {
-      "bookmaker_discovery": 1,
       "market_smoke": 1
     }
   },

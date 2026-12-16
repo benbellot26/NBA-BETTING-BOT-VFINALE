@@ -1,6 +1,6 @@
 {
   "schema": "pulsar-nba-official-report-probe-v1",
-  "checked_at": "2026-12-15T10:46:08.147273+00:00",
+  "checked_at": "2026-12-16T06:29:31.344764+00:00",
   "role": "NETWORK_DIAGNOSTIC_ONLY",
   "predictive_evidence_eligible": false,
   "production_provider_authorized": false,
@@ -82,8 +82,8 @@
   "gamebook_samples_total": 3,
   "media_central": {
     "ok": true,
-    "bytes": 244891,
-    "sha256": "81170375b1826a8554ba91a3b6760eb0a6866902a9fbb74fda53a9503b53e28f",
+    "bytes": 245374,
+    "sha256": "fe7153407ed2959339a5177c09b791eb6b18fae090186fe5f333749881db45e3",
     "term_hits": {
       "Latest Boxscore Lines": false,
       "Game-by-Game": false,
@@ -156,43 +156,26 @@
   "historical_injury_page": {
     "ok": true,
     "season": "2025-26",
-    "bytes": 215238,
-    "sha256": "dfed0c3debc75be570c5cf9f2749f5acdd6f1475bddfea4acf0ba90c39fd4ff4",
+    "bytes": 207207,
+    "sha256": "c76860b76ccdae086e20c41b530bb5dd372aca327ffc3521b60a07e0fe1f7729",
     "marker_counts": {
-      "Injury-Report_": 46,
-      "ak-static.cms.nba.com": 46,
-      "referee/injury": 46,
+      "Injury-Report_": 12,
+      "ak-static.cms.nba.com": 12,
+      "referee/injury": 12,
       "wp-json": 0,
       "admin-ajax": 0,
       "ajaxurl": 0,
       "iframe": 0
     },
     "safe_endpoint_hints": [
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_01_00AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_01_15AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_01_30AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_01_45AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_02_00AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_02_15AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_02_30AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_02_45AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_03_00AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_03_15AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_03_30AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_03_45AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_04_00AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_04_15AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_04_30AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_04_45AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_00AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_15AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_30AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_12_00AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_12_15AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_12_30AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_12_45AM.pdf",
+      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_01_00AM.pdf",
+      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_01_15AM.pdf",
+      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_00AM.pdf",
+      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_15AM.pdf",
+      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_30AM.pdf",
+      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_45AM.pdf",
       "https://cdn.nba.com/static/json/staticData/guides/nba-guide-aba.pdf",
-      "https://official.nba.com/_next/static/chunks/pages/players/injury-report-6b430fac43ab508a.js",
+      "https://official.nba.com/_next/static/chunks/pages/players/injury-report-0d3e1435c9d58a05.js",
       "https://official.nba.com/players/injury-report",
       "https://official.nba.com/site-manifest.json",
       "https://www.nba.com/players/injury-report"
@@ -228,7 +211,7 @@
       },
       {
         "id": null,
-        "src": "https://official.nba.com/_next/static/chunks/webpack-c00ad7621b98dbb2.js"
+        "src": "https://official.nba.com/_next/static/chunks/webpack-24fac8efed99035c.js"
       },
       {
         "id": null,
@@ -236,23 +219,23 @@
       },
       {
         "id": null,
-        "src": "https://official.nba.com/_next/static/chunks/main-4afcd4eb1a360123.js"
+        "src": "https://official.nba.com/_next/static/chunks/main-a2a43715da66093c.js"
       },
       {
         "id": null,
-        "src": "https://official.nba.com/_next/static/chunks/pages/_app-de6e1485b44147f5.js"
+        "src": "https://official.nba.com/_next/static/chunks/pages/_app-a0de109cb4e04bdd.js"
       },
       {
         "id": null,
-        "src": "https://official.nba.com/_next/static/chunks/26dc57fc-8aaf5eaa2a2dcc30.js"
+        "src": "https://official.nba.com/_next/static/chunks/26dc57fc-218ad2ee638cc158.js"
       },
       {
         "id": null,
-        "src": "https://official.nba.com/_next/static/chunks/45554-0691986cd1967fdf.js"
+        "src": "https://official.nba.com/_next/static/chunks/45554-5d52ebf896072a1e.js"
       },
       {
         "id": null,
-        "src": "https://official.nba.com/_next/static/chunks/46073-404474b296aef6db.js"
+        "src": "https://official.nba.com/_next/static/chunks/46073-4ab6db30002a881b.js"
       },
       {
         "id": null,
@@ -264,15 +247,15 @@
       },
       {
         "id": null,
-        "src": "https://official.nba.com/_next/static/chunks/pages/players/injury-report-6b430fac43ab508a.js"
+        "src": "https://official.nba.com/_next/static/chunks/pages/players/injury-report-0d3e1435c9d58a05.js"
       },
       {
         "id": null,
-        "src": "https://official.nba.com/_next/static/jLTrvBxL1rkIJTZrtScHN/_buildManifest.js"
+        "src": "https://official.nba.com/_next/static/Lokjt4QiR_eBONcE2L4tw/_buildManifest.js"
       },
       {
         "id": null,
-        "src": "https://official.nba.com/_next/static/jLTrvBxL1rkIJTZrtScHN/_ssgManifest.js"
+        "src": "https://official.nba.com/_next/static/Lokjt4QiR_eBONcE2L4tw/_ssgManifest.js"
       },
       {
         "id": null,
@@ -280,38 +263,21 @@
       },
       {
         "id": null,
-        "src": "https://official.nba.com/UDPRrSEZCLsAThXnZmcK/aGE7bJim9O5Nib/Qk1QICE/FmNSJhNC/UwE"
+        "src": "https://official.nba.com/6B9DfWVRq/Waxs/lJ6Li/_G4zwmuoc/L13G8b5r3aYN9S/ATlU/KQQZ/Py4KBlA"
       },
       {
         "id": null,
-        "src": "https://official.nba.com/UDPRrSEZCLsAThXnZmcK/wmE7bJim/U0JTICE/M0FsFn44/bwJ-AQ"
+        "src": "https://official.nba.com/6B9DfWVRq/Waxs/lJ6Li/_G4zwmuoc/ND3G8b5r/DEBX/OgIq/OhZWFwx-AQ"
       }
     ],
     "iframe_sources": [],
     "cms_asset_hints": [
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_01_00AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_01_15AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_01_30AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_01_45AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_02_00AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_02_15AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_02_30AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_02_45AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_03_00AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_03_15AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_03_30AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_03_45AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_04_00AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_04_15AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_04_30AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_04_45AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_00AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_15AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_30AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_12_00AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_12_15AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_12_30AM.pdf",
-      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_12_45AM.pdf"
+      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_01_00AM.pdf",
+      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_01_15AM.pdf",
+      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_00AM.pdf",
+      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_15AM.pdf",
+      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_30AM.pdf",
+      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_45AM.pdf"
     ],
     "raw_html_persisted": false
   },

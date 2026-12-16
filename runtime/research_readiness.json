@@ -5,7 +5,7 @@
       "injury_state": "UNAVAILABLE",
       "next_action": "wait for/currently repair official stats + injury availability",
       "ready": false,
-      "schedule_state": "OFFICIAL_PREGAME_FALLBACK",
+      "schedule_state": "ACCESS_BLOCKED",
       "state": "BLOCKED",
       "stats_state": "TIMEOUT"
     },
@@ -55,7 +55,7 @@
   },
   "benchmark_bookmaker": "pinnacle",
   "betting_certified": false,
-  "generated_at": "2026-12-16T20:25:44.868518+00:00",
+  "generated_at": "2026-12-16T21:56:46.129808+00:00",
   "live_betting_authorized": false,
   "pinnacle_replacement_allowed": false,
   "primary_blockers": [

@@ -32,7 +32,7 @@
         "total_mae_paired_metric_missing",
         "ml_brier_paired_metric_missing"
       ],
-      "state": "INCOMPLETE_GAMEBOOK_HISTORY",
+      "state": "NO_ELIGIBLE_FINAL_WINDOW",
       "teams_with_games": 30
     },
     "historical_pinnacle_research": {
@@ -55,7 +55,7 @@
   },
   "benchmark_bookmaker": "pinnacle",
   "betting_certified": false,
-  "generated_at": "2026-12-19T22:31:17.615380+00:00",
+  "generated_at": "2026-12-20T01:24:43.547622+00:00",
   "live_betting_authorized": false,
   "pinnacle_replacement_allowed": false,
   "primary_blockers": [

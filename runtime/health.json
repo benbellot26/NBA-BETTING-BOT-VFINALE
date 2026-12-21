@@ -1,12 +1,12 @@
 {
   "schema": "pulsar-nba-health-v1",
-  "generated_at": "2026-12-21T22:04:16.489404+00:00",
+  "generated_at": "2026-12-21T22:09:03.505059+00:00",
   "state": "PROVIDER_DEGRADED",
   "live_operational": false,
   "real_betting_authorized": false,
   "research_readiness": {
     "schema": "pulsar-nba-research-readiness-v1",
-    "generated_at": "2026-12-21T22:04:16.501278+00:00",
+    "generated_at": "2026-12-21T22:09:03.519142+00:00",
     "role": "RESEARCH_STATUS_ONLY",
     "live_betting_authorized": false,
     "betting_certified": false,
@@ -31,7 +31,7 @@
         "targeted_events": 10,
         "pinnacle_events": 10,
         "regional_pinnacle_present": true,
-        "complete_consensus_events": 1,
+        "complete_consensus_events": 9,
         "replacement_allowed": false
       },
       "historical_pinnacle_research": {
@@ -81,9 +81,9 @@
   "provider_ok": false,
   "provider_state": "BLOCKED",
   "diagnostics": {
-    "provider_age_hours": 0.42297556194444447,
+    "provider_age_hours": 0.5027021327777778,
     "provider_fresh": true,
-    "market_age_hours": 4.4705277777777776e-05,
+    "market_age_hours": 0.07977127611111112,
     "market_fresh": true
   },
   "provider_details": {
@@ -225,37 +225,40 @@
     }
   },
   "bookmaker_discovery": {
-    "checked_at": "2026-12-15T11:33:13.164577+00:00",
+    "checked_at": "2026-12-21T22:09:03.426455+00:00",
     "pinnacle_present": true,
     "pinnacle_state": "PRESENT_IN_DISCOVERY",
     "complete_featured_market_events": {
-      "fanduel": 2,
-      "sport888": 2,
-      "williamhill": 2,
-      "mybookieag": 2,
-      "coolbet": 2,
-      "matchbook": 2,
-      "onexbet": 2,
-      "unibet_nl": 2,
-      "betrivers": 2,
-      "draftkings": 2,
-      "betonlineag": 2,
-      "lowvig": 2,
-      "betmgm": 2,
-      "gtbets": 2,
-      "marathonbet": 2,
-      "pinnacle": 2,
-      "bovada": 2,
-      "tipico_de": 2,
-      "everygame": 2,
-      "betanysports": 1
+      "fanduel": 10,
+      "sport888": 10,
+      "mybookieag": 10,
+      "draftkings": 10,
+      "williamhill": 10,
+      "coolbet": 10,
+      "marathonbet": 10,
+      "matchbook": 10,
+      "unibet_nl": 10,
+      "betrivers": 10,
+      "lowvig": 10,
+      "betonlineag": 10,
+      "gtbets": 10,
+      "tipico_de": 10,
+      "betmgm": 10,
+      "pinnacle": 10,
+      "bovada": 10,
+      "betanysports": 10,
+      "everygame": 10,
+      "betus": 10,
+      "betsson": 3,
+      "nordicbet": 3,
+      "onexbet": 2
     },
     "consensus_market_events": {
-      "ML": 2,
-      "SPREAD": 2,
-      "TOTAL": 1
+      "ML": 10,
+      "SPREAD": 10,
+      "TOTAL": 9
     },
-    "complete_consensus_events": 1,
+    "complete_consensus_events": 9,
     "consensus_replaces_pinnacle": false
   },
   "www_stats_probe": {
@@ -745,10 +748,11 @@
     }
   },
   "odds_budget": {
-    "used": 1,
+    "used": 2,
     "limit": 48,
-    "remaining": 47,
+    "remaining": 46,
     "purposes": {
+      "bookmaker_discovery": 1,
       "market_smoke": 1
     }
   },

@@ -1,11 +1,11 @@
 {
   "schema": "pulsar-nba-operational-readiness-v1",
   "role": "PRESEASON_OPERATIONAL_GATE_ONLY",
-  "checked_at": "2026-12-21T22:04:16.431965+00:00",
+  "checked_at": "2026-12-22T19:54:22.079162+00:00",
   "max_age_hours": 24.0,
   "diagnostic_age_hours": {
-    "provider": 0.4229596066666667,
-    "market": 2.8749999999999997e-05
+    "provider": 0.0049417836111111104,
+    "market": 21.834930749166666
   },
   "ready_for_real_rehearsal": false,
   "live_operational": false,

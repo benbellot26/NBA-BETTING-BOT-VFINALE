@@ -1,12 +1,12 @@
 {
   "schema": "pulsar-nba-health-v1",
-  "generated_at": "2026-12-23T19:43:25.717141+00:00",
+  "generated_at": "2026-12-23T19:57:43.043889+00:00",
   "state": "PROVIDER_DEGRADED",
   "live_operational": false,
   "real_betting_authorized": false,
   "research_readiness": {
     "schema": "pulsar-nba-research-readiness-v1",
-    "generated_at": "2026-12-23T19:43:25.731319+00:00",
+    "generated_at": "2026-12-23T19:57:43.058746+00:00",
     "role": "RESEARCH_STATUS_ONLY",
     "live_betting_authorized": false,
     "betting_certified": false,
@@ -28,8 +28,8 @@
         "state": "PINNACLE_READY",
         "ready": true,
         "next_action": "capture prospective Pinnacle entry/close evidence",
-        "targeted_events": 8,
-        "pinnacle_events": 3,
+        "targeted_events": 20,
+        "pinnacle_events": 15,
         "regional_pinnacle_present": true,
         "complete_consensus_events": 9,
         "replacement_allowed": false
@@ -81,9 +81,9 @@
   "provider_ok": false,
   "provider_state": "BLOCKED",
   "diagnostics": {
-    "provider_age_hours": 0.165469415,
+    "provider_age_hours": 0.4036157338888889,
     "provider_fresh": true,
-    "market_age_hours": 23.30721976888889,
+    "market_age_hours": 4.872027777777778e-05,
     "market_fresh": true
   },
   "provider_details": {

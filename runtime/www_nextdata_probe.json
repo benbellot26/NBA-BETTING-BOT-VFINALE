@@ -1,6 +1,6 @@
 {
   "schema": "pulsar-nba-nextdata-reference-probe-v1",
-  "checked_at": "2026-12-23T19:33:19.823157+00:00",
+  "checked_at": "2026-12-24T19:29:40.421973+00:00",
   "season": "2025-26",
   "role": "REFERENCE_ONLY",
   "predictive_evidence_eligible": false,
@@ -65,7 +65,7 @@
   "pages": {
     "teams_advanced": {
       "ok": true,
-      "next_data_sha256": "2f6a321125719c55c76b04f049bec231fb9c8cb4bcaec8a4a679210661bc48ed",
+      "next_data_sha256": "110235512078626c6725fc314de6fc577b26837e451426a8f6f8dc75153b257b",
       "node_count": 4030,
       "max_depth": 11,
       "top_level_type": "dict",
@@ -192,7 +192,7 @@
         },
         {
           "path": "props.countrySplits",
-          "length": 107
+          "length": 117
         },
         {
           "path": "props.clientConfigSettings.targetMarkets.prime",
@@ -313,7 +313,7 @@
     },
     "teams_traditional": {
       "ok": true,
-      "next_data_sha256": "a2b7012721400481b6e50a788290be882f8421173a1dc477824bc8269cd49056",
+      "next_data_sha256": "e65a95443f340ffe07025ffb8fed22b312b55da1533836f17295c0034d06f917",
       "node_count": 4030,
       "max_depth": 11,
       "top_level_type": "dict",
@@ -440,7 +440,7 @@
         },
         {
           "path": "props.countrySplits",
-          "length": 107
+          "length": 117
         },
         {
           "path": "props.clientConfigSettings.targetMarkets.prime",
@@ -561,7 +561,7 @@
     },
     "players_advanced": {
       "ok": true,
-      "next_data_sha256": "48ea2bce969ad913bf0b7fba2f51e1017c42cc63bbdfdf7175f2db9d009c18a4",
+      "next_data_sha256": "3d0a8d408308063ce3be6103b70d5269afe9a84301792abfaff570c07d02c7ab",
       "node_count": 4430,
       "max_depth": 11,
       "top_level_type": "dict",
@@ -688,7 +688,7 @@
         },
         {
           "path": "props.countrySplits",
-          "length": 107
+          "length": 117
         },
         {
           "path": "props.clientConfigSettings.targetMarkets.prime",
@@ -809,7 +809,7 @@
     },
     "players_traditional": {
       "ok": true,
-      "next_data_sha256": "1aee474f4739f66df8d37f906b0d04d4801b159d7eb5cabd91ddf3bdcc4143ce",
+      "next_data_sha256": "392d0e7b5738c322461eecb0f0075d2cd4e1c35e958b288e8b13e1b803e16fcb",
       "node_count": 4430,
       "max_depth": 11,
       "top_level_type": "dict",
@@ -936,7 +936,7 @@
         },
         {
           "path": "props.countrySplits",
-          "length": 107
+          "length": 117
         },
         {
           "path": "props.clientConfigSettings.targetMarkets.prime",

@@ -1,6 +1,6 @@
 {
   "schema": "pulsar-nba-nextdata-reference-probe-v1",
-  "checked_at": "2026-12-24T19:29:40.421973+00:00",
+  "checked_at": "2026-12-25T19:16:57.520450+00:00",
   "season": "2025-26",
   "role": "REFERENCE_ONLY",
   "predictive_evidence_eligible": false,
@@ -65,7 +65,7 @@
   "pages": {
     "teams_advanced": {
       "ok": true,
-      "next_data_sha256": "110235512078626c6725fc314de6fc577b26837e451426a8f6f8dc75153b257b",
+      "next_data_sha256": "717534394699c4a114d63099a179b6abbc3a93228f1de126b8e155c808110f0e",
       "node_count": 4030,
       "max_depth": 11,
       "top_level_type": "dict",
@@ -313,7 +313,7 @@
     },
     "teams_traditional": {
       "ok": true,
-      "next_data_sha256": "e65a95443f340ffe07025ffb8fed22b312b55da1533836f17295c0034d06f917",
+      "next_data_sha256": "7ab0465ee179327f5a01c1d04eef0bce8c1be1925cb595ce964ad745a5d17cd2",
       "node_count": 4030,
       "max_depth": 11,
       "top_level_type": "dict",
@@ -561,7 +561,7 @@
     },
     "players_advanced": {
       "ok": true,
-      "next_data_sha256": "3d0a8d408308063ce3be6103b70d5269afe9a84301792abfaff570c07d02c7ab",
+      "next_data_sha256": "de25fe80633661d1d33420e269efb84bdcd0e997292fd5324877eedabf2893ee",
       "node_count": 4430,
       "max_depth": 11,
       "top_level_type": "dict",
@@ -809,7 +809,7 @@
     },
     "players_traditional": {
       "ok": true,
-      "next_data_sha256": "392d0e7b5738c322461eecb0f0075d2cd4e1c35e958b288e8b13e1b803e16fcb",
+      "next_data_sha256": "4fba97709fc49c0f15fb7ae8dff2a42863082d4e1dadd8b4ecf9de826f838e87",
       "node_count": 4430,
       "max_depth": 11,
       "top_level_type": "dict",

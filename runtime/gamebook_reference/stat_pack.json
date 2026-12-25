@@ -2894,7 +2894,7 @@
     }
   ],
   "collection_complete": false,
-  "date_to": "12/23/2026",
+  "date_to": "12/24/2026",
   "expected_gamebooks": 520,
   "gamebook_completeness": 0.9980769230769231,
   "gamebook_manifest_sha256": "41086b3854275ba9a666932a8a49c4eb0c531679f554066751b0eedc16c317ec",
@@ -2910,7 +2910,7 @@
       "reference_id": "espn-401914130"
     }
   ],
-  "observed_at": "2026-12-24T17:55:56.954754+00:00",
+  "observed_at": "2026-12-25T17:56:00.115813+00:00",
   "player_advanced": [
     {
       "DEF_RATING": 112.21580314177632,
@@ -19838,7 +19838,7 @@
   "schema": "pulsar-nba-gamebook-stat-pack-v1",
   "season": "2026-27",
   "source": "NBA_OFFICIAL_SCORERS_REPORT",
-  "stat_pack_sha256": "237355a7c96c20d4a9fe355d1e852c6ac09b9676cd0c670a5c1e236fea8828a5",
+  "stat_pack_sha256": "cd2e82730a76a760de2cbcbe47cac6eea4d4a0a299e700212b4cda6a1c553a2f",
   "teams_with_games": 30,
   "usage_scale": "fraction_0_to_1"
 }

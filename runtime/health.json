@@ -1,12 +1,12 @@
 {
   "schema": "pulsar-nba-health-v1",
-  "generated_at": "2026-12-28T23:19:38.836747+00:00",
+  "generated_at": "2026-12-28T23:27:13.673436+00:00",
   "state": "PROVIDER_DEGRADED",
   "live_operational": false,
   "real_betting_authorized": false,
   "research_readiness": {
     "schema": "pulsar-nba-research-readiness-v1",
-    "generated_at": "2026-12-28T23:19:38.848513+00:00",
+    "generated_at": "2026-12-28T23:27:13.681869+00:00",
     "role": "RESEARCH_STATUS_ONLY",
     "live_betting_authorized": false,
     "betting_certified": false,
@@ -81,9 +81,9 @@
   "provider_ok": false,
   "provider_state": "BLOCKED",
   "diagnostics": {
-    "provider_age_hours": 0.005130610000000001,
+    "provider_age_hours": 0.13147413472222222,
     "provider_fresh": true,
-    "market_age_hours": 28.454108255277777,
+    "market_age_hours": 28.58045178,
     "market_fresh": true
   },
   "provider_details": {
@@ -542,7 +542,7 @@
     "runner_auto_switch_allowed": false
   },
   "canonical_stats_reference": {
-    "checked_at": "2026-12-27T18:30:19.196278+00:00",
+    "checked_at": "2026-12-28T23:25:41.747399+00:00",
     "state": "TIMEOUT",
     "season": "2026-27",
     "date_to": null,

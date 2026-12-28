@@ -1,18 +1,19 @@
 {
   "schema": "pulsar-nba-operational-readiness-v1",
   "role": "PRESEASON_OPERATIONAL_GATE_ONLY",
-  "checked_at": "2026-12-27T18:52:24.137049+00:00",
+  "checked_at": "2026-12-28T23:19:38.786712+00:00",
   "max_age_hours": 24.0,
   "diagnostic_age_hours": {
-    "provider": 0.42401047861111113,
-    "market": 2.5005833333333334e-05
+    "provider": 0.005116711388888889,
+    "market": 28.454094356666666
   },
   "ready_for_real_rehearsal": false,
   "live_operational": false,
   "real_betting_authorized": false,
   "betting_certified": false,
   "failures": [
-    "provider_not_operational:BLOCKED"
+    "provider_not_operational:BLOCKED",
+    "market_smoke_stale>24h"
   ],
   "warnings": [
     "provider:schedule:ACCESS_BLOCKED",

@@ -1,12 +1,12 @@
 {
   "schema": "pulsar-nba-health-v1",
-  "generated_at": "2026-12-28T23:27:13.673436+00:00",
+  "generated_at": "2026-12-28T23:32:21.317498+00:00",
   "state": "PROVIDER_DEGRADED",
   "live_operational": false,
   "real_betting_authorized": false,
   "research_readiness": {
     "schema": "pulsar-nba-research-readiness-v1",
-    "generated_at": "2026-12-28T23:27:13.681869+00:00",
+    "generated_at": "2026-12-28T23:32:21.329809+00:00",
     "role": "RESEARCH_STATUS_ONLY",
     "live_betting_authorized": false,
     "betting_certified": false,
@@ -81,9 +81,9 @@
   "provider_ok": false,
   "provider_state": "BLOCKED",
   "diagnostics": {
-    "provider_age_hours": 0.13147413472222222,
+    "provider_age_hours": 0.21693081861111113,
     "provider_fresh": true,
-    "market_age_hours": 28.58045178,
+    "market_age_hours": 28.66590846388889,
     "market_fresh": true
   },
   "provider_details": {
